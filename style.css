@@ -1,0 +1,32 @@
+ html, body{
+   height: 100vh;
+   padding: 0px;
+   margin: 0;
+   font-size: 24px;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+  background-image:linear-gradient(45deg,red, rgb(0, 68, 255));
+  text-align: center;  
+}
+
+ul li{
+    display:inline-block;
+    margin:20px;
+    font-size:24px ;
+    color:rgb(95, 146, 148);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+
+
+}
+
+li:hover{
+  border-bottom: solid 4px rgba(255, 255, 255, 0.836);
+  cursor: pointer;
+}
+
+img{
+  width: 50px;
+}
+
